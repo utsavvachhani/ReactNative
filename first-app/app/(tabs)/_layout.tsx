@@ -5,18 +5,18 @@ import { HapticTab } from '@/components/haptic-tab';
 import { IconSymbol } from '@/components/ui/icon-symbol';
 
 export default function TabLayout() {
-  const colorScheme = 'dark'; // Force dark mode
+  const colorScheme = 'dark'; 
 
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: '#60A5FA', // Modern blue accent
-        tabBarInactiveTintColor: '#64748B', // Slate gray
+        tabBarActiveTintColor: '#60A5FA', 
+        tabBarInactiveTintColor: '#64748B', 
         headerShown: false,
         tabBarButton: HapticTab,
         tabBarStyle: {
-          backgroundColor: '#1E293B', // Dark card background
-          borderTopColor: '#334155', // Subtle border
+          backgroundColor: '#1E293B', 
+          borderTopColor: '#334155', 
           borderTopWidth: 1,
         },
         tabBarLabelStyle: {
